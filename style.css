@@ -1,0 +1,97 @@
+/* Reset and global styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: serif;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+
+/* Main container */
+#main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(202, 238, 202);
+}
+
+/* Game panel */
+#panel {
+    overflow: hidden;
+    width: 90%;
+    height: 90%;
+    border-radius: 7px;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Top panel with score/timer/hint */
+#ptop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: rgb(75, 104, 72);
+    color: #fff;
+}
+
+/* Individual elements inside top panel */
+.elem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100px;
+}
+
+.elem h2{
+    font-weight: 500;
+}
+
+/* Reusable box style */
+.box {
+    margin-top: 8px;
+    padding: 10px 15px;
+    background-color: white;
+    color: green;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Bottom panel where bubbles appear */
+#pbtm {
+    width: 100%;
+    height: calc(100%-100px)    ;
+    padding: 20px;
+    gap: 10px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Bubble style */
+.bubble {
+    width: 50px;
+    height: 50px;
+    color: white;
+    background-color: red;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.bubble:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+    background-color: darkred;
+}
